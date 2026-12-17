@@ -1,0 +1,6 @@
+id=munch_bt_avsync_fix
+name=Munch HOS4 BT A/V Sync Fix
+version=v1.0
+versionCode=1
+author=Jay_with_ai
+description=Sets audio.deep_buffer.media=false via resetprop to fix ~250ms Bluetooth video sync lag on HyperOS 4 (OS4.0.24.0.XKKCNXM).

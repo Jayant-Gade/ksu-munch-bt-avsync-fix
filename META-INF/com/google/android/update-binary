@@ -1,0 +1,23 @@
+#!/sbin/sh
+#################
+# Initialization
+#################
+umask 022
+ui_print() { echo "$1"; }
+OUTFD=$2
+ZIPFILE=$3
+
+# Standard Magisk/KernelSU module installer bootstrap
+if [ -f /data/adb/magisk/util_functions.sh ]; then
+  . /data/adb/magisk/util_functions.sh
+  mount_partitions
+  api_level_arch_detect
+  install_module
+  exit 0
+elif [ -f /data/adb/ksu/bin/busybox ]; then
+  ui_print "- Please flash this module inside KernelSU Manager"
+  exit 1
+else
+  ui_print "- Unsupported environment. Flash in KernelSU Manager."
+  exit 1
+fi

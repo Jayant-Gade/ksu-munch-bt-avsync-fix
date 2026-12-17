@@ -1,0 +1,2 @@
+# Fix ~250ms Bluetooth A/V sync lag on HyperOS 4 port
+audio.deep_buffer.media=false
